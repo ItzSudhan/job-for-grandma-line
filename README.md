@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/ItzSudhan/job-for-grandma-line/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 [![reward](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/ItzSudhan/job-for-grandma-line/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
-An entry for "Explain Your Job to Grandma in One Line": `main.py` writes a single sentence explaining what a podcaster does, built on Grandma's own hour-long phone calls, to `entry.txt`.
+An entry for "Explain Your Job to Grandma in One Line": `main.py` writes a single sentence explaining what a project manager does, built on Grandma running Thanksgiving, to `entry.txt`.
 
 ## Run it
 

@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I'm a project manager: like you at Thanksgiving, telling everyone what to "
-    "bring and when, and they still bring store-bought pie."
+    "I'm a project manager: I'm you at Thanksgiving, telling everyone what to "
+    "bring and when, and they still show up late with store-bought pie."
 )
 
 
