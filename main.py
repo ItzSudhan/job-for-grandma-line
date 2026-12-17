@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I'm a podcaster: I talk into a microphone for an hour like you on the "
-    "phone with Aunt Linda, except strangers choose to listen."
+    "I'm a podcaster, Grandma: it's your hour-long phone call with Aunt Linda, "
+    "except it's recorded and strangers listen on purpose."
 )
 
 
