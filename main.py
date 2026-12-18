@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I stop computer burglars, Grandma, mostly by banning the dog's name as a "
-    "password, so Biscuit1 has to go, and no, Biscuit2 doesn't count."
+    "I keep computer burglars out, Grandma, mostly by banning dogs' names as "
+    "passwords, so Biscuit1 has to go, and no, Biscuit2 doesn't count."
 )
 
 
